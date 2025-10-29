@@ -10,7 +10,7 @@ const partyDetails = {
   subtitle: "A Night of Frights & Fun!",
   date: "October 31st, 2025",
   time: "8:00 PM until the break of dawn",
-  location: "Toivolankatu 4, 20810 Turku",
+  location: "london hikondok",
   foodAndDrinks: {
     main: ["Spooky Cocktails & Potions", "Witch's Brew Punch", "Spiderweb Tacos"],
     vegan: ["Graveyard Veggie Platter", "Pumpkin Hummus with Bat Crackers"],
