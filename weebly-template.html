@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Haunted Hootenanny</title>
+    <style>
+        /* Basic Reset & Body Styles */
+        body {
+            margin: 0;
+            font-family: serif;
+            background-color: #111827; /* bg-gray-900 */
+            color: #ffffff; /* text-white */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 16px;
+        }
+
+        /* Main Card Container */
+        .party-card {
+            width: 100%;
+            max-width: 672px; /* max-w-3xl */
+            background-color: #1f2937; /* bg-gray-800 */
+            border: 4px solid #f97316; /* border-4 border-orange-600 */
+            box-shadow: 0 25px 50px -12px rgba(249, 115, 22, 0.25); /* shadow-2xl shadow-orange-900/50 */
+            border-radius: 8px;
+        }
+
+        /* Card Header */
+        .card-header {
+            text-align: center;
+            padding: 24px;
+            border-bottom: 1px solid #f97316; /* border-b border-orange-600 */
+        }
+        .card-header .title {
+            font-size: 2.25rem; /* text-3xl */
+            font-weight: 800; /* font-extrabold */
+            color: #fb923c; /* text-orange-400 */
+            letter-spacing: 0.05em; /* tracking-wider */
+            text-transform: uppercase;
+            margin: 0 16px;
+        }
+        .card-header .subtitle {
+            font-size: 1.25rem; /* text-xl */
+            color: #d1d5db; /* text-gray-300 */
+            margin-top: 8px;
+        }
+
+        /* Card Content */
+        .card-content {
+            padding: 24px;
+        }
+
+        /* Details Section */
+        .details-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 16px;
+            text-align: center;
+        }
+        @media (min-width: 768px) {
+            .details-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+        .detail-item {
+            background-color: #374151; /* bg-gray-700 */
+            padding: 16px;
+            border-radius: 8px;
+            border: 1px solid #4b5563; /* border-gray-600 */
+        }
+        .detail-item p {
+            margin: 4px 0;
+        }
+        .detail-item .label {
+            font-weight: 600; /* font-semibold */
+            font-size: 1.125rem; /* text-lg */
+        }
+        .detail-item .value {
+            color: #fdba74; /* text-orange-300 */
+        }
+
+        /* Section Titles (for Food/Activities) */
+        .section-title {
+            font-size: 1.5rem; /* text-xl */
+            font-weight: 700; /* font-bold */
+            color: #c084fc; /* text-purple-400 */
+            text-align: center;
+            margin-top: 32px;
+            margin-bottom: 16px;
+        }
+        
+        /* Food & Drinks Section */
+        .menu-section {
+            color: #d1d5db; /* text-gray-300 */
+            text-align: center;
+        }
+        .menu-section h4 {
+            font-weight: 700; /* font-bold */
+            font-size: 1.125rem; /* text-lg */
+            color: #fdba74; /* text-orange-300 */
+            margin-bottom: 8px;
+        }
+        .menu-section ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .menu-section li {
+            margin-bottom: 4px;
+        }
+
+        /* Activities Section */
+        .activities-list {
+            list-style-position: inside;
+            color: #d1d5db; /* text-gray-300 */
+            text-align: center;
+            max-width: 448px; /* max-w-md */
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .activities-list li {
+            margin-bottom: 8px;
+        }
+
+        /* Separator */
+        hr {
+            border: none;
+            height: 1px;
+            background-color: #f97316; /* bg-orange-600 */
+            margin: 32px 0;
+        }
+        .menu-separator {
+            background-color: #4b5563; /* bg-gray-600 */
+            margin: 16px 0;
+        }
+
+        /* RSVP Section */
+        .rsvp-section {
+            text-align: center;
+        }
+        .rsvp-section .scaredy-cat {
+            font-size: 1.25rem; /* text-xl */
+            font-weight: 700; /* font-bold */
+            color: #ef4444; /* text-red-500 */
+        }
+        .rsvp-section .deadline {
+            font-size: 1.125rem; /* text-lg */
+            color: #d1d5db; /* text-gray-300 */
+        }
+        .rsvp-button {
+            display: inline-block;
+            padding: 12px 24px;
+            margin-top: 16px;
+            font-size: 1.125rem; /* text-lg */
+            font-weight: 700; /* font-bold */
+            color: #ffffff;
+            background-color: #b91c1c; /* bg-red-700 */
+            border-radius: 9999px; /* rounded-full */
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+        .rsvp-button:hover {
+            background-color: #991b1b; /* hover:bg-red-800 */
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="party-card">
+        <div class="card-header">
+            <h1 class="title">👻 The Haunted Hootenanny 👻</h1>
+            <p class="subtitle">A Night of Frights & Fun!</p>
+        </div>
+        <div class="card-content">
+            
+            <!-- Details Section -->
+            <h3 class="section-title">Event Details</h3>
+            <div class="details-grid">
+                <div class="detail-item">
+                    <p class="label">📅 Date</p>
+                    <p class="value">October 31st, 2025</p>
+                </div>
+                <div class="detail-item">
+                    <p class="label">🕒 Time</p>
+                    <p class="value">8:00 PM until the break of dawn</p>
+                </div>
+                <div class="detail-item">
+                    <p class="label">📍 Location</p>
+                    <p class="value">london hikondok</p>
+                </div>
+            </div>
+
+            <hr class="menu-separator">
+
+            <!-- Food & Drinks Section -->
+            <h3 class="section-title">🍴 Food & Drinks</h3>
+            <div class="menu-section">
+                <div>
+                    <h4>Main Bites</h4>
+                    <ul>
+                        <li>Spooky Cocktails & Potions</li>
+                        <li>Witch's Brew Punch</li>
+                        <li>Spiderweb Tacos</li>
+                    </ul>
+                </div>
+                <hr class="menu-separator">
+                <div>
+                    <h4>Vegan Options</h4>
+                    <ul>
+                        <li>Graveyard Veggie Platter</li>
+                        <li>Pumpkin Hummus with Bat Crackers</li>
+                    </ul>
+                </div>
+                <hr class="menu-separator">
+                <div>
+                    <h4>Gluten-Free Options</h4>
+                    <ul>
+                        <li>Gluten-Free Goblin Bites</li>
+                        <li>Cauldron Chili</li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="menu-separator">
+
+            <!-- Activities Section -->
+            <h3 class="section-title">🎮 Fun & Games</h3>
+            <ul class="activities-list">
+                <li>Costume Contest (Prizes for Scariest, Funniest, and Most Original!)</li>
+                <li>DJ Graveyard Shift spinning terrifying tunes</li>
+                <li>Haunted Photo Booth</li>
+            </ul>
+
+            <hr>
+
+            <!-- RSVP Section -->
+            <div class="rsvp-section">
+                <p class="scaredy-cat">Don't be a scaredy-cat!</p>
+                <p class="deadline">RSVP by October 25th to ensure your spot in the crypt.</p>
+                <a href="#" class="rsvp-button">RSVP Now!</a>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
